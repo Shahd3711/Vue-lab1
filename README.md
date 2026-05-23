@@ -1,4 +1,4 @@
-# Lab 1 — Product Page 🌸
+# Lab 1 — Product Page 𐙚
 
 **VueJS Course · Day 1**  
 Data Binding, Directives & Computed Properties
