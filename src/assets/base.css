@@ -1,0 +1,50 @@
+/* ── Design Tokens ── */
+:root {
+  --color-blush: #f9d5e5;
+  --color-rose: #e8a0b0;
+  --color-deep-rose: #c96b85;
+  --color-mauve: #b5839a;
+  --color-cream: #fef6f0;
+  --color-plum: #7a4f6d;
+  --color-text: #3a2535;
+  --color-white: #ffffff;
+
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-full: 9999px;
+
+  --shadow-card: 0 4px 24px rgba(122, 79, 109, 0.1);
+  --shadow-card-hover: 0 16px 40px rgba(122, 79, 109, 0.18);
+  --transition-base: 0.25s ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-text);
+  background-color: var(--color-cream);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
